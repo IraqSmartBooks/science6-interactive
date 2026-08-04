@@ -7328,6 +7328,29 @@ if (reversed == null) { reversed = false; }
 	// actions tween:
 	this.timeline.addTween(cjs.Tween.get(this).call(this.frame_0).wait(2).call(this.frame_2).wait(363).call(this.frame_365).wait(162).call(this.frame_527).wait(270).call(this.frame_797).wait(382).call(this.frame_1179).wait(248).call(this.frame_1427).wait(215).call(this.frame_1642).wait(332).call(this.frame_1974).wait(355).call(this.frame_2329).wait(493).call(this.frame_2822).wait(9050));
 
+	// butns
+	this.play_btn = new lib.play_btn();
+	this.play_btn.name = "play_btn";
+	this.play_btn.setTransform(198.55,769.15,1,1,0,0,0,23.8,23.7);
+	new cjs.ButtonHelper(this.play_btn, 0, 1, 2, false, new lib.play_btn(), 3);
+
+	this.stop_btn = new lib.stop_btn();
+	this.stop_btn.name = "stop_btn";
+	this.stop_btn.setTransform(256.95,769.2,1,1,0,0,0,23.8,23.7);
+	new cjs.ButtonHelper(this.stop_btn, 0, 1, 2, false, new lib.stop_btn(), 3);
+
+	this.back_btn = new lib.re_btn();
+	this.back_btn.name = "back_btn";
+	this.back_btn.setTransform(140.35,769.1,0.968,0.968,0,0,0,0.2,0.1);
+	new cjs.ButtonHelper(this.back_btn, 0, 1, 2, false, new lib.re_btn(), 3);
+
+	this.next_btn = new lib.next_btn();
+	this.next_btn.name = "next_btn";
+	this.next_btn.setTransform(315.6,769.1,0.968,0.968,0,0,0,0.2,0.2);
+	new cjs.ButtonHelper(this.next_btn, 0, 1, 2, false, new lib.next_btn(), 3);
+
+	this.timeline.addTween(cjs.Tween.get({}).to({state:[]}).to({state:[{t:this.next_btn},{t:this.back_btn},{t:this.stop_btn},{t:this.play_btn}]},1).to({state:[]},11849).wait(22));
+
 	// Layer_16
 	this.instance = new lib.ksdksdfksdfskfeds("synched",14,false);
 	this.instance.setTransform(466.7,410.9,1.4002,1.6419,0,0,0,85.5,92.4);
@@ -7388,29 +7411,6 @@ if (reversed == null) { reversed = false; }
 	this.shape.setTransform(239.9979,384.0625,0.48,1.0334);
 
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[]}).to({state:[{t:this.shape},{t:this.instance_7}]},1).wait(11871));
-
-	// butns
-	this.play_btn = new lib.play_btn();
-	this.play_btn.name = "play_btn";
-	this.play_btn.setTransform(187.55,731.2,1,1,0,0,0,23.8,23.7);
-	new cjs.ButtonHelper(this.play_btn, 0, 1, 2, false, new lib.play_btn(), 3);
-
-	this.stop_btn = new lib.stop_btn();
-	this.stop_btn.name = "stop_btn";
-	this.stop_btn.setTransform(247.15,731.2,1,1,0,0,0,23.8,23.7);
-	new cjs.ButtonHelper(this.stop_btn, 0, 1, 2, false, new lib.stop_btn(), 3);
-
-	this.back_btn = new lib.re_btn();
-	this.back_btn.name = "back_btn";
-	this.back_btn.setTransform(126.35,731,0.968,0.968,0,0,0,0.2,0.1);
-	new cjs.ButtonHelper(this.back_btn, 0, 1, 2, false, new lib.re_btn(), 3);
-
-	this.next_btn = new lib.next_btn();
-	this.next_btn.name = "next_btn";
-	this.next_btn.setTransform(301.6,731.1,0.968,0.968,0,0,0,0.2,0.2);
-	new cjs.ButtonHelper(this.next_btn, 0, 1, 2, false, new lib.next_btn(), 3);
-
-	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.next_btn,p:{x:301.6,y:731.1}},{t:this.back_btn,p:{x:126.35,y:731}},{t:this.stop_btn,p:{x:247.15,y:731.2}},{t:this.play_btn,p:{x:187.55,y:731.2}}]}).to({state:[{t:this.next_btn,p:{x:315.6,y:769.1}},{t:this.back_btn,p:{x:140.35,y:769.1}},{t:this.stop_btn,p:{x:256.95,y:769.2}},{t:this.play_btn,p:{x:198.55,y:769.15}}]},14).to({state:[]},11857).wait(1));
 
 	// Layer_9
 	this.instance_8 = new lib.kjsbkjbkjsbgksjgsg("synched",0);
