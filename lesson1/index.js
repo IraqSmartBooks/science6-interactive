@@ -4283,7 +4283,7 @@ if (reversed == null) { reversed = false; }
 	this._renderFirstFrame();
 
 }).prototype = p = new cjs.MovieClip();
-p.nominalBounds = new cjs.Rectangle(-130.2,-81.4,262.2,178.2);
+p.nominalBounds = new cjs.Rectangle(-130.2,-81.4,262.1,178.2);
 
 
 (lib.sprite147 = function(mode,startPosition,loop,reversed) {
@@ -5424,7 +5424,7 @@ if (reversed == null) { reversed = false; }
 	this._renderFirstFrame();
 
 }).prototype = p = new cjs.MovieClip();
-p.nominalBounds = new cjs.Rectangle(-301.4,-217.9,786.4,620.4);
+p.nominalBounds = new cjs.Rectangle(-301.4,-217.9,786.3,620.4);
 
 
 (lib.butten_back_g_d3 = function(mode,startPosition,loop,reversed) {
@@ -5821,7 +5821,7 @@ if (reversed == null) { reversed = false; }
 	this._renderFirstFrame();
 
 }).prototype = p = new cjs.MovieClip();
-p.nominalBounds = new cjs.Rectangle(-301.4,-217.9,786.4,620.4);
+p.nominalBounds = new cjs.Rectangle(-301.4,-217.9,786.3,620.4);
 
 
 (lib.zcsdsdsaddfsdfsfgsgf = function(mode,startPosition,loop,reversed) {
@@ -7235,7 +7235,7 @@ p.nominalBounds = new cjs.Rectangle(-29.1,-28.9,58.2,58);
 
 
 // stage content:
-(lib.ession3_HTML5Canvas = function(mode,startPosition,loop,reversed) {
+(lib.photolysis_HTML5Canvas = function(mode,startPosition,loop,reversed) {
 if (loop == null) { loop = true; }
 if (reversed == null) { reversed = false; }
 	var props = new Object();
@@ -7464,25 +7464,25 @@ lib.properties = {
 	color: "#FFFFFF",
 	opacity: 1.00,
 	manifest: [
-		{src:"images/_16024105.jpg", id:"_16024105"},
-		{src:"images/_6dpi20.png", id:"_6dpi20"},
-		{src:"images/COVER.jpg", id:"COVER"},
-		{src:"images/Layer0.png", id:"Layer0"},
-		{src:"images/Tomato_Branch_PNG_Clipart481.png", id:"Tomato_Branch_PNG_Clipart481"},
-		{src:"sounds/albnaaaalthoaae1.mp3", id:"albnaaaalthoaae1"},
-		{src:"sounds/albnaaaalthoaae10.mp3", id:"albnaaaalthoaae10"},
-		{src:"sounds/albnaaaalthoaae11.mp3", id:"albnaaaalthoaae11"},
-		{src:"sounds/albnaaaalthoaae18.mp3", id:"albnaaaalthoaae18"},
-		{src:"sounds/albnaaaalthoaae4.mp3", id:"albnaaaalthoaae4"},
-		{src:"sounds/albnaaaalthoaae5.mp3", id:"albnaaaalthoaae5"},
-		{src:"sounds/albnaaaalthoaae6.mp3", id:"albnaaaalthoaae6"},
-		{src:"sounds/albnaaaalthoaae7.mp3", id:"albnaaaalthoaae7"},
-		{src:"sounds/albnaaaalthoaae8.mp3", id:"albnaaaalthoaae8"},
-		{src:"sounds/albnaaaalthoaae9.mp3", id:"albnaaaalthoaae9"},
-		{src:"sounds/yas.mp3", id:"yas"},
-		{src:"sounds/sound145overtodown.mp3", id:"sound145overtodown"},
-		{src:"sounds/no.mp3", id:"no"},
-		{src:"sounds/sound31ideltoover.mp3", id:"sound31ideltoover"}
+		{src:"images/_16024105.jpg?1788377545650", id:"_16024105"},
+		{src:"images/_6dpi20.png?1788377545650", id:"_6dpi20"},
+		{src:"images/COVER.jpg?1788377545650", id:"COVER"},
+		{src:"images/Layer0.png?1788377545650", id:"Layer0"},
+		{src:"images/Tomato_Branch_PNG_Clipart481.png?1788377545650", id:"Tomato_Branch_PNG_Clipart481"},
+		{src:"sounds/albnaaaalthoaae1.mp3?1788377545650", id:"albnaaaalthoaae1"},
+		{src:"sounds/albnaaaalthoaae10.mp3?1788377545650", id:"albnaaaalthoaae10"},
+		{src:"sounds/albnaaaalthoaae11.mp3?1788377545650", id:"albnaaaalthoaae11"},
+		{src:"sounds/albnaaaalthoaae18.mp3?1788377545650", id:"albnaaaalthoaae18"},
+		{src:"sounds/albnaaaalthoaae4.mp3?1788377545650", id:"albnaaaalthoaae4"},
+		{src:"sounds/albnaaaalthoaae5.mp3?1788377545650", id:"albnaaaalthoaae5"},
+		{src:"sounds/albnaaaalthoaae6.mp3?1788377545650", id:"albnaaaalthoaae6"},
+		{src:"sounds/albnaaaalthoaae7.mp3?1788377545650", id:"albnaaaalthoaae7"},
+		{src:"sounds/albnaaaalthoaae8.mp3?1788377545650", id:"albnaaaalthoaae8"},
+		{src:"sounds/albnaaaalthoaae9.mp3?1788377545650", id:"albnaaaalthoaae9"},
+		{src:"sounds/yas.mp3?1788377545650", id:"yas"},
+		{src:"sounds/sound145overtodown.mp3?1788377545650", id:"sound145overtodown"},
+		{src:"sounds/no.mp3?1788377545650", id:"no"},
+		{src:"sounds/sound31ideltoover.mp3?1788377545650", id:"sound31ideltoover"}
 	],
 	preloads: []
 };
