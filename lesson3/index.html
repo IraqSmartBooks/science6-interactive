@@ -6,10 +6,7 @@
 <meta charset="UTF-8">
 
 <meta name="viewport"
-      content="width=device-width,
-               initial-scale=1.0,
-               maximum-scale=1.0,
-               user-scalable=no">
+      content="width=device-width, initial-scale=1.0">
 
 <meta name="authoring-tool"
       content="Adobe_Animate_CC">
@@ -19,55 +16,28 @@
 <style>
 
 html, body {
-    margin: 0;
-    padding: 0;
     width: 100%;
     height: 100%;
+    margin: 0;
+    padding: 0;
     overflow: hidden;
-    background-color: #ffffff;
+    background: #ffffff;
 }
 
-body {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-
-#animation_container {
-    position: relative;
-    flex-shrink: 0;
-    overflow: hidden;
-    background-color: #ffffff;
+#animation_container,
+#_preload_div_ {
+    position: absolute;
+    margin: auto;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
 }
 
 #canvas {
     position: absolute;
     left: 0;
     top: 0;
-    display: none;
-    background-color: #ffffff;
-}
-
-#dom_overlay_container {
-    pointer-events: none;
-    overflow: hidden;
-    position: absolute;
-    left: 0;
-    top: 0;
-    display: none;
-}
-
-#_preload_div_ {
-    position: fixed;
-    inset: 0;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-
-#_preload_div_ img {
-    max-width: 100%;
-    max-height: 100%;
 }
 
 </style>
@@ -172,82 +142,28 @@ function handleComplete(evt, comp) {
         );
     };
 
-    // Dynamic responsive scaling
+    // Original Adobe Animate responsive scaling
 
-    function resizeLesson() {
-
-        var originalWidth = lib.properties.width;
-        var originalHeight = lib.properties.height;
-
-        var availableWidth = window.innerWidth;
-        var availableHeight = window.innerHeight;
-
-        var pixelRatio = window.devicePixelRatio || 1;
-
-        var scale = Math.min(
-            availableWidth / originalWidth,
-            availableHeight / originalHeight
-        );
-
-        var displayWidth = originalWidth * scale;
-        var displayHeight = originalHeight * scale;
-
-        anim_container.style.width =
-            displayWidth + "px";
-
-        anim_container.style.height =
-            displayHeight + "px";
-
-        canvas.style.width =
-            displayWidth + "px";
-
-        canvas.style.height =
-            displayHeight + "px";
-
-        canvas.width =
-            Math.round(displayWidth * pixelRatio);
-
-        canvas.height =
-            Math.round(displayHeight * pixelRatio);
-
-        dom_overlay_container.style.width =
-            displayWidth + "px";
-
-        dom_overlay_container.style.height =
-            displayHeight + "px";
-
-        stage.scaleX =
-            canvas.width / originalWidth;
-
-        stage.scaleY =
-            canvas.height / originalHeight;
-
-        stage.tickOnUpdate = false;
-
-        stage.update();
-
-        stage.tickOnUpdate = true;
-    }
-
-    window.addEventListener(
-        "resize",
-        resizeLesson
-    );
-
-    window.addEventListener(
-        "orientationchange",
-        function() {
-            setTimeout(resizeLesson, 200);
-        }
+    AdobeAn.makeResponsive(
+        true,
+        'both',
+        true,
+        1,
+        [
+            canvas,
+            preloaderDiv,
+            anim_container,
+            dom_overlay_container
+        ]
     );
 
     AdobeAn.compositionLoaded(lib.properties.id);
 
     fnStartAnimation();
 
-    resizeLesson();
-
-    requestAnimationFrame(resizeLesson);
+    requestAnimationFrame(function() {
+        window.dispatchEvent(new Event("resize"));
+    });
 
 }
 
@@ -271,24 +187,48 @@ function playSound(id, loop, offset) {
 <body onload="init();">
 
     <div id="animation_container"
-         style="width:480px; height:800px;">
+         style="background-color:#ffffff;
+                width:480px;
+                height:800px;">
 
         <canvas id="canvas"
                 width="480"
-                height="800">
+                height="800"
+                style="position:absolute;
+                       display:none;
+                       background-color:#ffffff;">
         </canvas>
 
-        <div id="dom_overlay_container">
+        <div id="dom_overlay_container"
+             style="pointer-events:none;
+                    overflow:hidden;
+                    width:480px;
+                    height:800px;
+                    position:absolute;
+                    left:0;
+                    top:0;
+                    display:none;">
         </div>
 
     </div>
 
-    <div id="_preload_div_">
+    <div id="_preload_div_"
+         style="position:absolute;
+                width:480px;
+                height:800px;
+                text-align:center;">
 
-        <img src="images/_preloader.gif">
+        <span style="display:inline-block;
+                     height:100%;
+                     vertical-align:middle;">
+        </span>
+
+        <img src="images/_preloader.gif"
+             style="vertical-align:middle;
+                    max-width:100%;
+                    max-height:100%;">
 
     </div>
 
 </body>
-
 </html>
